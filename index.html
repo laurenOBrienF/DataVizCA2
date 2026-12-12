@@ -1,0 +1,532 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/scripts.js" defer></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#home">My<span class="brand-accent"> Portfolio.</span></a>
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <!--LINKS-->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#education">Education</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#experience">Experience</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#achievements">Achievements</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                    <!--light mode-->
+                    <li class="nav-item">
+                        <button class="btn btn-outline-info" id="theme-toggle">
+                            Light Mode
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+<main>
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center"> 
+                <div class="col-lg-7 hero-content">
+                    <p class="hero-intro">Welcome to my Portfolio</p>
+                    <h1>Hi, I'm <span class="highlight">Lauren O'Brien Farrell</span></h1>
+                    <h2>Computing Student | Machine Learning & AI</h2>
+                    <p class="hero-description">
+                        I'm a computing student in TU Dublin with an interest in Infrastructure, Artifical Intelligence and Machine Learning. I enjoy
+                        learning new technologies and developing
+                        creative solutions to problems.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View MyProjects</a>
+                        <a href="#contact" class="btn btn-outline-info">Contact Me</a>
+                    </div>
+                </div>
+                <div class="col-lg-5 text-center hero-image">
+                    <img src="assets/profileimg.jpg" alt="Profile Photo" class="img-fluid profile-img">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- About Me -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="row align-items-center"> 
+                <div class="col-lg-9 about-content">
+                    <p class="about-intro">Get To Know Me</p>
+                    <h2>About Me</h2>
+                    <p class="about-description">
+                        I'm a Computing Student in TU Dublin, specialising in Machine Learning and Artificial Intelligence. I have stron interests in technology and enjoy exploring how the things I've learned can be applied in the real world.
+                    </p>
+                    <p class="about-description">
+                        Throughout my studies, I've developed experience in prohramming, software development, databases and machine learning. I'm always looking to expand my knowledge, take on new challeneges and develoope my technical skills.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Education -->
+    <section id="education" class="education-section">
+        <div class="container">
+            <div class="section-heading">
+                <p class="education-intro">MY BACKGROUND</p>
+                <h2>Education</h2>
+                <p class="section-description">My academic journey and qualifications.</p>
+            </div>
+            <!-- Education Cards -->
+            <div class="row g-4"> <!--using this container and these cards for most sections-->
+                <!-- TU Dublin -->
+                <div class="col-lg-6">
+                    <div class="card education-card h-100">
+                        <div class="card-body">
+                            <p class="education-date">CURRENT STUDIES</p>
+                            <h3 class="card-title">BSc Computing with Machine Learning and AI</h3>
+                            <h5 class="education-institution">TU Dublin</h5>
+                            <p class="card-text">
+                                Studying Computing with a specialisation
+                                in Machine Learning and Artificial
+                                Intelligence. Developing knowledge in
+                                programming, software development,
+                                data processing and intelligent systems.
+                            </p>
+                            <h5 class="education-tag">Undergraduate Degree</h5>
+                        </div>
+                    </div>
+                </div>
+                <!-- PLC -->
+                <div class="col-lg-6">
+                    <div class="card education-card h-100">
+                        <div class="card-body">
+                            <p class="education-date">PREVIOUS STUDIES</p>
+                            <h3 class="card-title">Computer Science and Software Development</h3>
+                            <h5 class="education-institution">PLC Qualification</h5>
+                            <p class="card-text">
+                                Completed a PLC in Computer Science and
+                                Software Development, building an
+                                introduction to programming and the
+                                foundations of computing.
+                            </p>
+                            <h5 class="education-tag">Further Education</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- grades -->
+            <div class="grades-section">
+                <h3>Module Results</h3>
+                <div class="grades-list">
+                    <div class="grade-item">
+                        <span>Network Fundamentals</span>
+                        <strong>B+</strong>
+                    </div>
+                    <div class="grade-item">
+                        <span>Routing & Switching</span>
+                        <strong>B+</strong>
+                    </div>
+                    <div class="grade-item">
+                        <span>Information Security</span>
+                        <strong>A</strong>
+                    </div>
+                    <div class="grade-item">
+                        <span>Advanced Database Technologies</span>
+                        <strong>B+</strong>
+                    </div>
+                    <div class="grade-item">
+                        <span>Client Side Web Development</span>
+                        <strong>B+</strong>
+                    </div>
+                    <div class="grade-item">
+                        <span>Database Admin and Analysis</span>
+                        <strong>B</strong>
+                    </div>
+                    <div class="grade-item">
+                        <span>Software Development</span>
+                        <strong>B+</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Projects -->
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <div class="section-heading">
+                <p class="projects-intro">MY WORK</p>
+                <h2>Projects</h2>
+                <p>A selection of projects I've worked on throughout my studies</p>
+            </div>
+            <!-- PROJECT Cards -->
+            <div class="row g-4">
+                <!-- ML PROJECT -->
+                <div class="col-lg-6">
+                    <div class="card projects-card h-100">
+                        <div class="card-body">
+                            <p class="project-status">Ongoing Project</p>
+                            <h3 class="card-title">Phishing Website Detection Using Machine Learning</h3>
+                            <h5 class="project-date">4th Year</h5>
+                            <p class="card-text">
+                                Currently working on a project that focuses developing machine learning algorthims to classify legitimate and phishing websites based on URL features.
+                            </p>
+                            <h5 class="project-tag">Python</h5>
+                            <h5 class="project-tag">SciKit-Learn</h5>
+                            <h5 class="project-tag">Keras</h5>
+                            <h5 class="project-tag">Pandas</h5>
+                        </div>
+                    </div>
+                </div>
+                <!-- HACHATHON 1 -->
+                <div class="col-lg-6">
+                    <div class="card projects-card h-100">
+                        <div class="card-body">
+                            <p class="project-status">Completed Project</p>
+                            <h3 class="card-title">Protoype Callbell System </h3>
+                            <h5 class="project-date">3rd Year</h5>
+                            <p class="card-text">
+                                Competed against other students in a Hackathon in partnership with AWS and TUH to create a protoype call bell system for patients with difficulties using the system currently in place.
+                            </p>
+                            <h5 class="project-tag">Micro:bit</h5>
+                            <h5 class="project-tag">Databases</h5>
+                            <h5 class="project-tag">Visual Paradigm</h5>
+                            <h5 class="project-tag">Python</h5>
+                        </div>
+                    </div>
+                </div>
+                <!--hacathon 2-->
+                <div class="col-lg-6">
+                    <div class="card projects-card h-100">
+                        <div class="card-body">
+                            <p class="project-status">Completed Project</p>
+                            <h3 class="card-title">Prototype App - Bleedless</h3>
+                            <h5 class="project-date">2nd Year</h5>
+                            <p class="card-text">
+                                Competed against other students in a Hackathon in partnership with AWS and TUH to create a protoype app for patientes with bleding disorders to track conditiions and medications through diary systems and medications barcode scanner.
+                            </p>
+                                <h5 class="project-tag">CSS</h5>
+                                <h5 class="project-tag">Python</h5>
+                                <h5 class="project-tag">Figma</h5>
+                                <h5 class="project-tag">Java</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card projects-card h-100">
+                        <div class="card-body">
+                            <p class="project-status">Completed Project</p>
+                            <h3 class="card-title">Pep and Step E-commerce Website </h3>
+                            <h5 class="project-date">2nd Year</h5>
+                            <p class="card-text">
+                                Worked with two other students to create and ecomerce site selling shoes using the Django framework with styling done in CSS, bootstrap, and JavaScript.
+                            </p>
+                                <h5 class="project-tag">CSS</h5>
+                                <h5 class="project-tag">Python</h5>
+                                <h5 class="project-tag">Figma</h5>
+                                <h5 class="project-tag">Java</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Experience -->
+    <section id="experience" class="work-section">
+        <div class="container">
+            <div class="section-heading">
+                <p class="work-intro">MY WORK EXPERIENCE</p>
+                <h2>Tallaght University Hospital</h2>
+                <p>My responsibilities, experience, contributions, and skill development in Tallaght University Hospital ICT Department</p>
+            </div>
+            <!-- work Cards -->
+            <div class="row g-4">
+                <!-- Responsibilities -->
+                <div class="col-lg-6">
+                    <div class="card work-card h-100">
+                        <div class="card-body">
+                            <h3 class="card-title">Responsibilities</h3>
+                            <ul class="work-list">
+                                <li>Working with EPR systems.</li>
+                                <li>Managing bulk uploads and ensuring information is accurate.</li>
+                                <li>Enforcing access security on applications.</li>
+                                <li>Configuring devices in preparation for deployment.</li>
+                                <li>Training staff members on software and hardware before deployment.</li>
+                                <li>Resolving support tickets.</li>
+                                <li>Troubleshooting devices.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card work-card h-100">
+                        <div class="card-body">
+                            <h3 class="card-title">Contributions</h3>
+                            <ul class="work-list">
+                                <li>Assisting e-Heatlh Trainers with training superusers.</li>
+                                <li>Working with project managers to install hardware software before project launch.</li>
+                                <li>Handling administrative tasks on e-Learning platform.</li>
+                                <li>Took active part in multiple project Go Live days.</li>
+                                <li>Checking and verfiying training status before givining access.</li>
+                                <li>Worked on for Go Live project weeks.</li>
+                                <li>Software testing with vendors.</li>
+                                <li>Preparing new infrastructure for deployment.</li>
+                                <li>Installing infrastructure devices.</li>
+                                <li>Data Analysis work.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card work-card h-100">
+                        <div class="card-body">
+                            <h3 class="card-title">Skill Development</h3>
+                            <ul class="work-list">
+                                <li>Communicate effectively with professionals in multiple fields outside of and in computing.</li>
+                                <li>Work independently on projects.</li>
+                                <li>Work in multi-disciplinary groups.</li>
+                                <li>Develope and configure data communication systems i.e routers, switchs, LAN, VLAN</li>
+                                <li>Plan, connect and configure a network with the appropriate cables and device interconnections</li>
+                                <li>Prepare data for analysis, including cleaning, transforming and imputing missing values, using standard methods and tools like Excel, R, Python;</li>
+                                <li>Take responsibility for work and presentation of result.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card work-card h-100">
+                        <div class="card-body">
+                            <h3 class="card-title">Overall Experience</h3>
+                            <p class="card-text">
+                                My experience in the ICT Department at Tallaght University Hospital allowed me to apply my computing knowledge in a real-world healthcare environment. I gained practical experience working with clinical systems, IT infrastructure,troubleshooting and data analysis. I also had the opportunity to collaborate with project managers, e-Health trainers, vendors and healthcare professionals, developing my communication, teamwork and problem-solving skills. This experience gave me a greater understanding of how technology supports hospital operations and strengthened my interest in pursuing a career in computing and technology.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Skills -->
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <div class="section-heading">
+                <p class="skills-intro">MY SKILLS</p>
+                <h2>Skills and Technologies</h2>
+                <p>Skills I've developed throughout my studies and placement.</p>
+            </div>
+            <div class="skills-filter">
+                <button class="btn btn-primary active" data-filter="all">All</button>
+                <button class="btn btn-outline-primary" data-filter="programming">Programming</button>
+                <button class="btn btn-outline-primary" data-filter="machine-learning">Machine Learning</button>
+                <button class="btn btn-outline-primary" data-filter="networking">Networking</button>
+                <button class="btn btn-outline-primary" data-filter="databases">Databases</button>
+                <button class="btn btn-outline-primary" data-filter="security">Security</button>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-6 skill-card" data-category="machine-learning">
+                    <div class="card skills-card h-100">
+                        <div class="card-body">
+                            <h3 class="card-title">Machine Learning and Data</h3>
+                            <h5 class="skill-tag">Python</h5>
+                            <h5 class="skill-tag">SciKit-Learn</h5>
+                            <h5 class="skill-tag">Keras</h5>
+                            <h5 class="skill-tag">Pandas</h5>
+                            <h5 class="skill-tag">Google Colab</h5>
+                            <h5 class="skill-tag">Jupyter Notebook</h5>
+                            <h5 class="skill-tag">Deep Learning</h5>
+                            <h5 class="skill-tag">Machine Learning</h5>
+                            <h5 class="skill-tag">Data Preprocessing</h5>
+                            <h5 class="skill-tag">Neural Networks</h5>
+                            <h5 class="skill-tag">Model Evaluation</h5>
+                            <h5 class="skill-tag">Data Cleaning</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 skill-card" data-category="networking">
+                    <div class="card skills-card h-100">
+                        <div class="card-body">
+                            <h3 class="card-title">Networking & Security</h3>
+                            <h5 class="skill-tag">Cisco IOS</h5>
+                            <h5 class="skill-tag">Aruba</h5>
+                            <h5 class="skill-tag">Packet Tracer</h5>
+                            <h5 class="skill-tag">Network Configuration</h5>
+                            <h5 class="skill-tag">Routing and Switching</h5>
+                            <h5 class="skill-tag">Network Troubleshooting</h5>
+                            <h5 class="skill-tag">Access Control</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 skill-card" data-category="databases">
+                    <div class="card skills-card h-100">
+                        <div class="card-body">
+                            <h3 class="card-title">Databases</h3>
+                            <h5 class="skill-tag">SQL</h5>
+                            <h5 class="skill-tag">PLSQL</h5>
+                            <h5 class="skill-tag">MongoDB</h5>
+                            <h5 class="skill-tag">Oracle APEX</h5>
+                            <h5 class="skill-tag">Azure DevOPs</h5>
+                            <h5 class="skill-tag">Excel</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 skill-card" data-category="programming">
+                    <div class="card skills-card h-100">
+                        <div class="card-body">
+                            <h3 class="card-title">Programing and Web Development</h3>
+                            <h5 class="skill-tag">Python</h5>
+                            <h5 class="skill-tag">Java</h5>
+                            <h5 class="skill-tag">JavaScript</h5>
+                            <h5 class="skill-tag">TypeScript</h5>
+                            <h5 class="skill-tag">Django</h5>
+                            <h5 class="skill-tag">Bootstrap</h5>
+                            <h5 class="skill-tag">Git</h5>
+                            <h5 class="skill-tag">GitHub</h5>
+                            <h5 class="skill-tag">CSS</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 skill-card" data-category="security">
+                    <div class="card skills-card h-100">
+                        <div class="card-body">
+                            <h3 class="card-title">Information Security</h3>
+                            <h5 class="skill-tag">Linux</h5>
+                            <h5 class="skill-tag">Docker</h5>
+                            <h5 class="skill-tag">Tshark</h5>
+                            <h5 class="skill-tag">Wireshark</h5>
+                            <h5 class="skill-tag">Bash Scripting</h5>
+                            <h5 class="skill-tag">Software Testing</h5>
+                            <h5 class="skill-tag">Device Configuration</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+    <!-- Achievements -->
+     <!--https://bootstrap.build/guides/bootstrap-timeline/  - just styled differently-->
+    <section id="achievements" class="achievement-section">
+        <div class="container">
+            <div class="section-heading">
+                <p class="achievment-intro">MY Achievements</p>
+                <h2>Achievments throughout college</h2>
+                <p>Important milestones and experiences throughout my college journey.</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-9 mx-auto">
+                    <ol class="list-unstyled border-start border-2 ms-2 ps-4">
+                        <!--Work PLacement-->
+                        <li class="position-relative mb-4">
+                            <span class="timeline-marker"></span>
+                            <time class="timeline-date">December 3rd Year</time>
+                            <h3 class="h5 mt-1 mb-2">Placement Acceptance</h3>
+                            <p class="timeline-description"> Accepted into a work placement with Tallaght University Hospital's ICT Department.</p>
+                        </li>
+                        <!--Hackathon 2-->
+                        <li class="position-relative mb-4">
+                            <span class="timeline-marker"></span>
+                            <time class="timeline-date">October 3rd Year</time>
+                            <h3 class="h5 mt-1 mb-2">Won Best Use Of Technology</h3>
+                            <p class="timeline-description"> Participated in a healthcare hackathon,
+                            collaborating on a prototype call bell system
+                            designed to support patients experiencing
+                            difficulties with the existing system.</p>
+                        </li>
+                        <!--Dell-->
+                        <li class="position-relative mb-4">
+                            <span class="timeline-marker"></span>
+                            <time class="timeline-date">November 2nd Year</time>
+                            <h3 class="h5 mt-1 mb-2">Dell Stem Aspire Mentorship Program</h3>
+                            <p class="timeline-description"> Became a Dell mentee, participating in professional development sessions covering CV development,LinkedIn, artificial intelligence and cybersecurity.</p>
+                        </li>
+                        <li class="position-relative mb-4">
+                            <span class="timeline-marker"></span>
+                            <time class="timeline-date">October 2nd Year</time>
+                            <h3 class="h5 mt-1 mb-2">Won Most Innovative Solution</h3>
+                            <p class="timeline-description"> Participated in a healthcare hackathon,
+                            collaborating on a prototype  application to help patients with
+                            bleeding disorders track their conditions and medication.</p>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+    </section>
+    <!-- Contact -->
+    <section id="contact" class="contact-section">
+    <div class="container">
+        <div class="section-heading">
+            <p class="contact-intro">GET IN TOUCH</p>
+            <h2>Contact Me</h2>
+            <p class="section-description">
+                Feel free to get in touch if you would like to discuss
+                opportunities or connect with me.
+            </p>
+        </div>
+        <button type="button" class="btn btn-primary"
+                data-bs-toggle="modal" data-bs-target="#contactModal">Contact Me
+        </button>
+    </div>
+    </section>
+<!--contact modal-->
+    <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content p-4">
+                <button type="button" class="btn-close ms-auto" data-bs-dismiss="modal" aria-label="Close"></button>
+                <h2 class="h4 mt-2" id="contactModalTitle">Contact Me</h2>
+                <p>Feel free to get in touch!</p>
+                <p><strong>Email:</strong>email@example.com</p>
+                <p><strong>LinkedIn:</strong>
+                    <a href="LINKEDIN-URL" target="_blank">View my LinkedIn</a>
+                </p>
+                <p><strong>GitHub:</strong>
+                    <a href="GITHUB-URL" target="_blank">View my GitHub</a>
+                </p>
+            </div>
+        </div>
+    </div>
+    <!-- Hobbies & Interests -->
+    <section id="hobbies"></section>
+</main>
+<footer class="footer-section">
+    <div class="container">
+        <div class="footer-content">
+            <p>My Portfolio.</p>
+            <p>Computing Student | Machine Learning & AI</p>
+            <p class="footer-copyright">
+                &copy; 2026 My Portfolio. All rights reserved.
+            </p>
+            <a href="#home">Back to Top ↑</a>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
